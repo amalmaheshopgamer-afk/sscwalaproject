@@ -1,0 +1,17 @@
+body{background-color: black;}
+
+
+h1{color: #d4ff00;}
+
+
+p{color: #d4ff00;}
+
+img{
+width: 200px;
+height: 200px;
+border-radius: 50%;
+object-fit: cover;
+border: 3px solid white;
+
+
+}
