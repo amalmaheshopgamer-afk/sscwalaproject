@@ -1,0 +1,35 @@
+body{
+background-color: rgb(255, 255, 255);
+
+background-image: url("japan.jpg.png")
+
+}
+
+h1{
+color: #ffffff;
+background-color: black;
+
+
+}
+
+p{
+color: hsl(0, 0%, 100%);
+background-color: black;}
+
+h2{
+    color: rgb(255, 255, 255);
+    background-color: black;
+}
+
+a{color: #ffffff;
+    background-color: black;
+
+}
+
+
+
+
+    
+
+
+
